@@ -1,0 +1,391 @@
+.citizen-id-card.modern-style {
+  background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 50%, #e0e7ff 100%);
+  border-radius: 4px;
+  padding: 6px;
+  color: #1a237e;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  width: 323.39px; /* 85.60 mm - Standard ID card width (CR-80) */
+  height: 204px; /* 53.98 mm - Standard ID card height */
+  margin: 0 auto;
+  border: 1.5px solid #3b82f6;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Subtle background pattern - disabled for PDF generation */
+.citizen-id-card.modern-style::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 50%, rgba(59, 130, 246, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.citizen-id-card.modern-style.no-pattern::before {
+  display: none;
+}
+
+.citizen-id-card.modern-style > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header Section */
+.id-card-header-new {
+  margin-bottom: 4px;
+  position: relative;
+}
+
+.header-emblem-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin-bottom: 3px;
+}
+
+.coat-of-arms-img {
+  width: 28px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+.header-title-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.title-somali {
+  font-size: 7px;
+  font-weight: 800;
+  color: #1e40af;
+  margin: 0 0 1px 0;
+  letter-spacing: 0.2px;
+  line-height: 1.1;
+}
+
+.title-english {
+  font-size: 5.5px;
+  font-weight: 700;
+  color: #2563eb;
+  margin: 0 0 1px 0;
+  letter-spacing: 0.15px;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.title-arabic {
+  font-size: 5px;
+  font-weight: 600;
+  color: #3b82f6;
+  margin: 0;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.1;
+}
+
+.header-divider {
+  height: 0.5px;
+  background: linear-gradient(to right, #3b82f6, #60a5fa, #3b82f6);
+  margin: 2px 0;
+}
+
+.id-card-type-new {
+  text-align: center;
+  margin-top: 2px;
+}
+
+.id-card-type-new p {
+  font-size: 4.5px;
+  font-weight: 700;
+  color: #1e40af;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.status-badge-new {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  padding: 2px 5px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-weight: 700;
+  font-size: 6px;
+  box-shadow: 0 1px 3px rgba(16, 185, 129, 0.3);
+  line-height: 1;
+}
+
+.status-icon {
+  font-size: 7px;
+}
+
+.status-text {
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
+/* Main Body */
+.id-card-body-new {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 5px;
+  margin-bottom: 3px;
+  padding: 4px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 3px;
+  backdrop-filter: blur(5px);
+}
+
+/* Left Side */
+.id-card-left-new {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.photo-section {
+  position: relative;
+}
+
+.photo-label-top {
+  font-size: 4px;
+  font-weight: 700;
+  color: #1e40af;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 2px;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.id-card-photo-new {
+  width: 80px;
+  height: 95px;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1.5px solid #3b82f6;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-placeholder-new {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5px;
+  font-weight: 700;
+  color: #60a5fa;
+  text-transform: uppercase;
+}
+
+.flag-section {
+  width: 80px;
+}
+
+.somali-flag-img {
+  width: 100%;
+  height: 45px;
+  border-radius: 3px;
+  border: 1.5px solid #3b82f6;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+  background: white;
+}
+
+.status-badge-inactive {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  padding: 3px 5px;
+  border-radius: 3px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  box-shadow: 0 1px 3px rgba(239, 68, 68, 0.3);
+  line-height: 1.2;
+}
+
+/* Right Side - Information */
+.id-card-right-new {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.info-row-new {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding-bottom: 3px;
+  border-bottom: 0.5px solid rgba(59, 130, 246, 0.2);
+}
+
+.info-row-new:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.info-label-new {
+  font-size: 4.5px;
+  font-weight: 700;
+  color: #1e40af;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+}
+
+.info-value-new {
+  font-size: 6.5px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: 0.2px;
+  line-height: 1.3;
+}
+
+.name-value {
+  font-size: 7.5px;
+  letter-spacing: 0.3px;
+  line-height: 1.3;
+}
+
+/* Footer */
+.id-card-footer-new {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding-top: 2px;
+  border-top: 0.5px solid rgba(59, 130, 246, 0.3);
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+}
+
+.qr-code-placeholder {
+  width: 28px;
+  height: 28px;
+  background: white;
+  border: 1px solid #3b82f6;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.qr-pattern {
+  width: 100%;
+  height: 100%;
+  background: 
+    repeating-linear-gradient(0deg, #1e293b 0px, #1e293b 0.5px, transparent 0.5px, transparent 1px),
+    repeating-linear-gradient(90deg, #1e293b 0px, #1e293b 0.5px, transparent 0.5px, transparent 1px);
+  border-radius: 1px;
+}
+
+/* Disable gradient for PDF generation to avoid canvas pattern errors */
+.qr-pattern.no-gradient {
+  background: #1e293b !important;
+  background-image: none !important;
+}
+
+.footer-right {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.signature-area {
+  width: 100%;
+  max-width: 75px;
+}
+
+.signature-line-new {
+  height: 12px;
+  border-bottom: 0.5px solid #1e40af;
+  background: linear-gradient(to right, transparent 0%, rgba(30, 64, 175, 0.05) 50%, transparent 100%);
+  margin-bottom: 1px;
+}
+
+.signature-label-new {
+  font-size: 3.5px;
+  font-weight: 600;
+  color: #1e40af;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* Responsive Design - Scale up for better visibility on larger screens */
+@media (min-width: 768px) {
+  .citizen-id-card.modern-style {
+    transform: scale(1.5);
+    transform-origin: top center;
+    margin-bottom: 150px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .citizen-id-card.modern-style {
+    transform: scale(2);
+    transform-origin: top center;
+    margin-bottom: 250px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .citizen-id-card.modern-style {
+    transform: scale(2.5);
+    transform-origin: top center;
+    margin-bottom: 350px;
+  }
+}
+
+/* Print styles - actual size */
+@media print {
+  .citizen-id-card.modern-style {
+    width: 85.60mm !important;
+    height: 53.98mm !important;
+    transform: scale(1) !important;
+    margin: 0 !important;
+    padding: 6px !important;
+    page-break-inside: avoid;
+  }
+  
+  .citizen-id-card.modern-style::before {
+    display: none !important;
+  }
+}
